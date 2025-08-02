@@ -1,0 +1,64 @@
+.navbar{
+    background-color: #010030;
+    height: 90px;
+    padding: 0 30px;
+}
+.navbar-brand {
+  color: white !important;
+}
+.navbar .nav-link {
+  color: white !important;
+}
+.navbar .dropdown-menu .dropdown-item {
+  color: rgb(255, 255, 255); /* o white, si querés menú blanco también */
+}
+
+.navbar .dropdown-menu .dropdown-item:hover {
+  background-color: #020060; /* Fondo al pasar el mouse */
+}
+.navbar .dropdown-menu {
+  background-color: #010030; /* Fondo del menú desplegable */
+}
+.navbar-collapse {
+    background-color: #010030; /* Fondo del menú colapsado */
+    padding: 15px;
+}
+.navbar-toggler-icon {
+  background-image: url('data:image/svg+xml;charset=UTF8,%3Csvg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath stroke="white" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" d="M4 7h22M4 15h22M4 23h22"/%3E%3C/svg%3E');
+}
+
+
+body {
+    background-color: #010041;
+    color: white;
+     padding-top: 75px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #020060;
+    color: white;
+    border: none;
+    margin: 0 20px 20px 0;
+}
+
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.btn {
+    background-color: #010030;
+    color: #ffffff;
+    border: none;
+}
